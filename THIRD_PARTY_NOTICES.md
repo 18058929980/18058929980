@@ -1,0 +1,33 @@
+# Third-party notices
+
+## Kalaris Labs — Research Agent Skills
+
+The skills under `skills/scientific-writing/`, `skills/literature-review/`, `skills/systematic-review-prisma/`, `skills/citation-verification/`, `skills/unslop-academic-writing/`, `skills/abstract-and-title/`, `skills/peer-review/`, `skills/rebuttal-and-response-to-reviewers/`, `skills/reproducibility-statement/`, and `skills/academic-workflow-tools/` are adapted from related guidance in [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills). Source consulted on 2026-12-09. The upstream project is distributed under the MIT License. These local skills are substantially rewritten and do not include upstream scripts or reference assets.
+
+Copyright (c) 2026 Kalaris Labs. Adapted material is provided under the following MIT License terms:
+
+```text
+MIT License
+
+Copyright (c) 2026 Kalaris Labs
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+This notice applies only to the adapted skill material identified above; it does not determine the license for other repository content.
