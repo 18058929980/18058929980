@@ -1,6 +1,6 @@
 ---
 name: statistical-analysis
- description: Help plan, conduct, check, and report statistical analyses for research using the study design, data provenance, assumptions, effect sizes, uncertainty, and reproducible code.
+description: Help plan, conduct, check, and report statistical analyses for research using the study design, data provenance, assumptions, effect sizes, uncertainty, and reproducible code.
 license: MIT (adapted; see THIRD_PARTY_NOTICES.md)
 ---
 

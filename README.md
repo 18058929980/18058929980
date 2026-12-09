@@ -7,6 +7,11 @@
 | 技能 | 用途 |
 |---|---|
 | [scientific-writing](skills/scientific-writing/SKILL.md) | 论文规划与起草、证据溯源、方法和结果一致性、研究诚信 |
+| [empirical-study-design](skills/empirical-study-design/SKILL.md) | 实证研究问题、设计、抽样、测量、偏差控制、伦理和分析计划 |
+| [statistical-power](skills/statistical-power/SKILL.md) | 样本量与检验效能的前瞻性论证、敏感性分析及模拟思路 |
+| [survey-research](skills/survey-research/SKILL.md) | 问卷研究的构念、抽样、题项、预测试、隐私和报告 |
+| [qualitative-research](skills/qualitative-research/SKILL.md) | 访谈、观察和文本研究的抽样、分析、反思性及证据呈现 |
+| [manuscript-generation](skills/manuscript-generation/SKILL.md) | 基于作者提供的真实材料构建论文草稿，并保留缺失信息占位符 |
 | [literature-review](skills/literature-review/SKILL.md) | 叙述性/整合性文献综述的检索规划、主题综合与研究空白分析 |
 | [systematic-review-prisma](skills/systematic-review-prisma/SKILL.md) | 系统综述协议、可复现检索、筛选记录和 PRISMA 报告 |
 | [citation-verification](skills/citation-verification/SKILL.md) | 核验参考文献元数据、出版状态及正文引文是否支持论断 |
@@ -21,15 +26,25 @@
 | [paper-corpus-rag](skills/paper-corpus-rag/SKILL.md) | 在获准使用的论文库中做本地检索问答，并给出页码/段落依据 |
 | [academic-workflow-tools](skills/academic-workflow-tools/SKILL.md) | 合理使用 Zotero、BibTeX、学术索引、LaTeX/Pandoc、Git 等工具 |
 
+## 论文项目脚手架
+
+仓库提供一个 Python 标准库脚本，可创建论文、研究方案、分析计划、数据字典和文献证据台账的空白项目结构：
+
+```bash
+python3 tools/scaffold_paper.py --output ./my-paper --title "Working title" --study-type observational
+```
+
+脚本只创建新目录；若目标目录已存在就拒绝覆盖。生成的是带明确占位符的草稿模板，不会生成研究结果、引用、数据或伦理审批。运行后请依据真实设计和目标期刊修改。
+
 ## 使用
 
 把需要的技能目录复制到 Agent 支持的 Skills 目录，然后用自然语言提出任务。例如：
 
-- “用 `literature-review` 帮我根据现有文献做主题综合，先列检索范围和证据缺口。”
+- “用 `empirical-study-design` 帮我检查研究问题、抽样单位和可能的混杂因素。”
+- “用 `statistical-power` 做样本量敏感性分析；不要猜测效应量。”
+- “用 `survey-research` 审核问卷题项是否中性、可理解且对应研究构念。”
+- “用 `manuscript-generation` 根据我提供的结果和核验过的文献搭建论文初稿。”
 - “用 `citation-verification` 核对这份 BibTeX 参考文献；查找失败和未找到请分开报告。”
-- “用 `peer-review` 审阅这篇稿件，只报告能在稿件中定位的问题。”
-- “用 `paper-corpus-rag` 在我的本地论文库中回答问题，并给出原文页码。”
-- “用 `statistical-analysis` 检查分析计划、假设和报告内容；不要为追求显著性更换检验。”
 
 具体 Skills 目录因工具平台而异；请确认对应 Agent 的技能发现规则。各技能也可直接作为提示词指南阅读。
 

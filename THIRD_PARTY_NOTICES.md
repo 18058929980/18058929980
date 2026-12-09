@@ -2,7 +2,9 @@
 
 ## Kalaris Labs — Research Agent Skills
 
-The skills under `skills/scientific-writing/`, `skills/literature-review/`, `skills/systematic-review-prisma/`, `skills/citation-verification/`, `skills/bibtex-hygiene/`, `skills/unslop-academic-writing/`, `skills/abstract-and-title/`, `skills/peer-review/`, `skills/rebuttal-and-response-to-reviewers/`, `skills/reproducibility-statement/`, `skills/statistical-analysis/`, `skills/scientific-visualization/`, `skills/paper-corpus-rag/`, and `skills/academic-workflow-tools/` are adapted from related guidance in [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills). Source consulted on 2026-12-09. The upstream project is distributed under the MIT License. These local skills are substantially rewritten and do not include upstream scripts or reference assets.
+The skills under `skills/scientific-writing/`, `skills/literature-review/`, `skills/systematic-review-prisma/`, `skills/citation-verification/`, `skills/bibtex-hygiene/`, `skills/unslop-academic-writing/`, `skills/abstract-and-title/`, `skills/peer-review/`, `skills/rebuttal-and-response-to-reviewers/`, `skills/reproducibility-statement/`, `skills/statistical-analysis/`, `skills/scientific-visualization/`, `skills/paper-corpus-rag/`, `skills/academic-workflow-tools/`, `skills/empirical-study-design/`, and `skills/statistical-power/` are adapted from related guidance in [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills). Source consulted on 2026-12-09. The upstream project is distributed under the MIT License. These local skills are substantially rewritten and do not include upstream scripts or reference assets.
+
+The `skills/survey-research/`, `skills/qualitative-research/`, and `skills/manuscript-generation/` guides and `tools/scaffold_paper.py` are original repository materials.
 
 Copyright (c) 2026 Kalaris Labs. Adapted material is provided under the following MIT License terms:
 
