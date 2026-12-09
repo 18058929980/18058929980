@@ -4,9 +4,15 @@
 
 The skills under `skills/scientific-writing/`, `skills/literature-review/`, `skills/systematic-review-prisma/`, `skills/citation-verification/`, `skills/bibtex-hygiene/`, `skills/unslop-academic-writing/`, `skills/abstract-and-title/`, `skills/peer-review/`, `skills/rebuttal-and-response-to-reviewers/`, `skills/reproducibility-statement/`, `skills/statistical-analysis/`, `skills/scientific-visualization/`, `skills/paper-corpus-rag/`, `skills/academic-workflow-tools/`, `skills/empirical-study-design/`, and `skills/statistical-power/` are adapted from related guidance in [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills). Source consulted on 2026-12-09. The upstream project is distributed under the MIT License. These local skills are substantially rewritten and do not include upstream scripts or reference assets.
 
-The `skills/survey-research/`, `skills/qualitative-research/`, and `skills/manuscript-generation/` guides and `tools/scaffold_paper.py` are original repository materials.
+## Jonas Weinert — EconAgentSkills
 
-Copyright (c) 2026 Kalaris Labs. Adapted material is provided under the following MIT License terms:
+The guidance in `skills/stata-data-cleaning/`, `skills/stata-data-workflow/`, and `skills/stata-econometrics/` is adapted and substantially rewritten from the corresponding skills in [JonasWeinert/EconAgentSkills](https://github.com/JonasWeinert/EconAgentSkills), source commit `c1b8b1ef7ab59e6858fe3599a39d4732e5a76142`. That repository dedicates its work to the public domain under CC0 1.0 Universal. No upstream scripts or examples are copied into these local skill files.
+
+## Original repository material
+
+`skills/survey-research/`, `skills/qualitative-research/`, `skills/manuscript-generation/`, `tools/scaffold_paper.py`, and `tools/dta_inventory.py` are original repository materials.
+
+Copyright (c) 2026 Kalaris Labs. Adapted MIT material is provided under the following MIT License terms:
 
 ```text
 MIT License

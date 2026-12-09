@@ -2,7 +2,25 @@
 
 面向论文选题、文献综述、写作修改、引用核验、同行评审和投稿准备的精选 Agent Skills。技能是工作流指南，不代替作者判断、学科专家审查或期刊的最新要求。
 
-## 已收录技能
+## Stata 与 `.dta` 数据
+
+| 技能/工具 | 用途 |
+|---|---|
+| [stata-data-cleaning](skills/stata-data-cleaning/SKILL.md) | 清理、编码、标签、缺失值、重复值、跨期 harmonize、验证和隐私保护 |
+| [stata-data-workflow](skills/stata-data-workflow/SKILL.md) | 管理 `.dta` 项目结构、ID/面板键、merge/append/reshape 和可复现 do-file |
+| [stata-econometrics](skills/stata-econometrics/SKILL.md) | Stata 回归、面板、DiD、IV、RDD、推断和结果报告的设计约束 |
+| [dta_inventory.py](tools/dta_inventory.py) | 只读生成 `.dta` 数据集/变量清单，不导出行级观测值 |
+
+DTA 清单工具需要 `pandas` 和 `pyreadstat`：
+
+```bash
+python -m pip install pandas pyreadstat
+python tools/dta_inventory.py ./data/raw --output ./data_inventory
+```
+
+工具拒绝覆盖已有输出目录。请注意：变量名、变量标签和文件路径本身也可能包含敏感信息，分享前先审查。它只做元数据盘点，不清洗或改写原始 `.dta`。
+
+## 已收录学术技能
 
 | 技能 | 用途 |
 |---|---|
@@ -28,30 +46,27 @@
 
 ## 论文项目脚手架
 
-仓库提供一个 Python 标准库脚本，可创建论文、研究方案、分析计划、数据字典和文献证据台账的空白项目结构：
-
 ```bash
 python3 tools/scaffold_paper.py --output ./my-paper --title "Working title" --study-type observational
 ```
 
-脚本只创建新目录；若目标目录已存在就拒绝覆盖。生成的是带明确占位符的草稿模板，不会生成研究结果、引用、数据或伦理审批。运行后请依据真实设计和目标期刊修改。
+脚本只创建新目录；目标存在时拒绝覆盖。生成的是带占位符的空白模板，不会生成研究结果、引用、数据或伦理审批。
 
 ## 使用
 
-把需要的技能目录复制到 Agent 支持的 Skills 目录，然后用自然语言提出任务。例如：
+把需要的技能目录复制到 Agent 支持的 Skills 目录，按自然语言提出任务。例如：
 
-- “用 `empirical-study-design` 帮我检查研究问题、抽样单位和可能的混杂因素。”
-- “用 `statistical-power` 做样本量敏感性分析；不要猜测效应量。”
-- “用 `survey-research` 审核问卷题项是否中性、可理解且对应研究构念。”
-- “用 `manuscript-generation` 根据我提供的结果和核验过的文献搭建论文初稿。”
-- “用 `citation-verification` 核对这份 BibTeX 参考文献；查找失败和未找到请分开报告。”
+- “用 `stata-data-cleaning` 先盘点这个 DTA，确认键和缺失值规则后再给我清洗 do-file。”
+- “用 `stata-econometrics` 检查这个 DiD 设计的处理时点、识别假设和聚类层级。”
+- “用 `dta_inventory.py` 生成数据字典草稿，不要输出样本行。”
+- “用 `manuscript-generation` 根据核验过的结果和来源搭建论文初稿。”
 
-具体 Skills 目录因工具平台而异；请确认对应 Agent 的技能发现规则。各技能也可直接作为提示词指南阅读。
+Skills 目录因 Agent 平台而异，请查阅对应工具的技能发现规则。Stata 命令和用户编写的 ado 包版本应以本机 `help` 和官方文档为准。
 
-## 选择与可靠性原则
+## 可靠性与隐私原则
 
-优先收录跨学科、可执行、明确边界并强调证据核验的技能。对于规范、期刊格式和软件命令，使用时应核对最新版官方文档。学术数据库覆盖并不完整；检索不到不代表文献不存在。AI 输出、格式检查和自动化工具均不能代替作者核实。涉及统计方法选择、复杂设计或高风险结论时，应寻求合格统计顾问。
+原始数据只读；不静默删除、去重、改码或合并；缺失值编码须先依据问卷/数据字典确认。不要把含个人信息、保密或受限的 `.dta` 文件、日志或代码本提交到公开仓库。工具输出的元数据也需检查隐私。所有结果由研究者核实，复杂设计应咨询合格的统计/计量专家。
 
 ## 来源和许可
 
-部分技能参考并改编自采用 MIT 许可的 [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)；来源和许可条款见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本仓库技能经过精选和重写，未复制上游脚本。
+部分技能参考并改编自采用 MIT 许可的 [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)；部分 Stata 数据管理和回归技能参考并改编自 [JonasWeinert/EconAgentSkills](https://github.com/JonasWeinert/EconAgentSkills)，该仓库以 CC0 1.0 将作品奉献至公有领域。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
