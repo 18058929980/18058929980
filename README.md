@@ -8,17 +8,36 @@
 |---|---|
 | [stata-data-cleaning](skills/stata-data-cleaning/SKILL.md) | 清理、编码、标签、缺失值、重复值、跨期 harmonize、验证和隐私保护 |
 | [stata-data-workflow](skills/stata-data-workflow/SKILL.md) | 管理 `.dta` 项目结构、ID/面板键、merge/append/reshape 和可复现 do-file |
+| [stata-dta-ingestion](skills/stata-dta-ingestion/SKILL.md) | 用 pyreadstat 分块读取、核验 `.dta` 完整解析与元数据，不承诺语义无误 |
 | [stata-econometrics](skills/stata-econometrics/SKILL.md) | Stata 回归、面板、DiD、IV、RDD、推断和结果报告的设计约束 |
 | [dta_inventory.py](tools/dta_inventory.py) | 只读生成 `.dta` 数据集/变量清单，不导出行级观测值 |
+| [dta_validate.py](tools/dta_validate.py) | 分块读取整个 `.dta`，核对行数、列结构和读取期间文件哈希 |
 
-DTA 清单工具需要 `pandas` 和 `pyreadstat`：
+DTA 工具需要 `pandas` 和 `pyreadstat`：
 
 ```bash
 python -m pip install pandas pyreadstat
 python tools/dta_inventory.py ./data/raw --output ./data_inventory
+python tools/dta_validate.py ./data/raw/survey.dta --chunk-size 100000
 ```
 
-工具拒绝覆盖已有输出目录。请注意：变量名、变量标签和文件路径本身也可能包含敏感信息，分享前先审查。它只做元数据盘点，不清洗或改写原始 `.dta`。
+清单工具拒绝覆盖已有输出目录。核验器不输出行级观测，但解析通过不代表变量含义、标签、单位或数值正确；关键文件仍应与 Stata/数据字典独立核对。变量名、标签和路径也可能敏感，分享前先审查。
+
+## Excel 与大工作簿
+
+| 技能/工具 | 用途 |
+|---|---|
+| [excel-large-workbook](skills/excel-large-workbook/SKILL.md) | 大型工作簿的流式读取/写入、内存和行列上限、公式缓存与隐私注意事项 |
+| [spreadsheet-audit](skills/spreadsheet-audit/SKILL.md) | 检查表格结构、质量、公式、缺失值、重复键及隐私，不静默改写 |
+| [xlsx_to_csv.py](tools/xlsx_to_csv.py) | 以只读流式方式将一个 `.xlsx`/`.xlsm` 工作表导出为 CSV，不覆盖原文件 |
+| [office_inventory.py](tools/office_inventory.py) | 只读盘点 PDF/DOCX/XLSX/XLSM 文件结构 |
+
+```bash
+python -m pip install openpyxl
+python tools/xlsx_to_csv.py workbook.xlsx --sheet "Data" --output ./export/data.csv
+```
+
+导出使用公式缓存值，不会重新计算公式；缓存可能缺失或过期。以公式字符开头的文本会加单引号以降低 CSV 公式注入风险；CSV 不保留单元格格式、宏或工作簿功能。超出 Excel 行列上限或不适合工作簿规模的数据应使用 Parquet、数据库或分区 CSV。
 
 ## 已收录学术技能
 
@@ -59,6 +78,8 @@ python3 tools/scaffold_paper.py --output ./my-paper --title "Working title" --st
 - “用 `stata-data-cleaning` 先盘点这个 DTA，确认键和缺失值规则后再给我清洗 do-file。”
 - “用 `stata-econometrics` 检查这个 DiD 设计的处理时点、识别假设和聚类层级。”
 - “用 `dta_inventory.py` 生成数据字典草稿，不要输出样本行。”
+- “用 `dta_validate.py` 分块完整读取这个 DTA，核对读取行数和文件哈希，再按数据字典说明潜在语义风险。”
+- “用 `xlsx_to_csv.py` 流式导出工作簿的 Data 表；先确认公式缓存和 CSV 格式损失是否可接受。”
 - “用 `manuscript-generation` 根据核验过的结果和来源搭建论文初稿。”
 
 Skills 目录因 Agent 平台而异，请查阅对应工具的技能发现规则。Stata 命令和用户编写的 ado 包版本应以本机 `help` 和官方文档为准。

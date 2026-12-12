@@ -10,7 +10,7 @@ The guidance in `skills/stata-data-cleaning/`, `skills/stata-data-workflow/`, an
 
 ## Original repository material
 
-`skills/survey-research/`, `skills/qualitative-research/`, `skills/manuscript-generation/`, `tools/scaffold_paper.py`, and `tools/dta_inventory.py` are original repository materials.
+`skills/survey-research/`, `skills/qualitative-research/`, `skills/manuscript-generation/`, `skills/stata-dta-ingestion/`, `skills/excel-large-workbook/`, `tools/scaffold_paper.py`, `tools/dta_inventory.py`, `tools/dta_validate.py`, and `tools/xlsx_to_csv.py` are original repository materials.
 
 Copyright (c) 2026 Kalaris Labs. Adapted MIT material is provided under the following MIT License terms:
 
