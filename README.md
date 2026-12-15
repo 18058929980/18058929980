@@ -35,6 +35,7 @@ python tools/dta_inventory.py ./data/raw --output ./data_inventory
 | [citation-verification](skills/citation-verification/SKILL.md) | 核验参考文献元数据、出版状态及正文引文是否支持论断 |
 | [bibtex-hygiene](skills/bibtex-hygiene/SKILL.md) | 清理 BibTeX/BibLaTeX 重复项、键值、字段与排版问题 |
 | [unslop-academic-writing](skills/unslop-academic-writing/SKILL.md) | 去除空泛冗词，提升准确性，同时保留原意、证据边界和作者风格 |
+| [language-quality-check](skills/language-quality-check/SKILL.md) | 使用 LanguageTool / textidote 等检查语法与文风；不用于规避查重或 AI 检测 |
 | [abstract-and-title](skills/abstract-and-title/SKILL.md) | 撰写和修改标题、摘要、关键词及投稿摘要 |
 | [peer-review](skills/peer-review/SKILL.md) | 对论文进行有证据依据、可操作且建设性的评阅 |
 | [rebuttal-and-response-to-reviewers](skills/rebuttal-and-response-to-reviewers/SKILL.md) | 整理审稿意见、拟定逐点回复并检查回应覆盖情况 |
