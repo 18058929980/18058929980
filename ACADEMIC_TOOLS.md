@@ -13,6 +13,15 @@
 | [Crossref](https://www.crossref.org/) / [OpenAlex](https://openalex.org/) / [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | DOI/学术元数据及学科文献发现 | 在线数据/API 服务；分别遵守各自数据使用政策。数据库检索不等同于引用核验。 |
 | [Citation Gecko](https://citationgecko.azurewebsites.net/) / [Inciteful](https://inciteful.xyz/) | 沿引用网络发现相关研究 | 在线服务；查证论文版本、来源及结论时仍应阅读原文。 |
 
+## 语言与文风检查
+
+| 工具 | 用途 | 获取方式 / 使用边界 |
+|---|---|---|
+| [LanguageTool](https://github.com/languagetool-org/languagetool) | 多语言语法、拼写和文风检查 | 开源项目；检查当前版本的语言支持。优先本地或机构批准的部署，不要未经授权上传未发表稿件。 |
+| [textidote](https://github.com/sylvainhalle/textidote) | LaTeX 文稿的拼写、语法和文风检查 | 开源项目；适用于 LaTeX 工作流。逐条审阅建议，保留原意和学科术语。 |
+
+这类检查器只能提示可能的语言问题，不验证原创性、事实或引文，也不能可靠判断作者身份。不要将其用于规避查重或 AI 写作检测。
+
 ## PDF、Word 与 Excel
 
 | 工具 | 适用场景 | 获取方式 / 许可线索 |
@@ -55,6 +64,7 @@
 - [`skills/reproducible-analysis/SKILL.md`](skills/reproducible-analysis/SKILL.md)：统计分析计划、诊断、稳健性和可复现结果报告。
 - [`skills/scientific-visualization/SKILL.md`](skills/scientific-visualization/SKILL.md)：已有技能，指导准确、可读、可追溯的论文图表。
 - [`skills/citation-verification/SKILL.md`](skills/citation-verification/SKILL.md)：已有技能，指导来源和引文核验。
+- [`skills/language-quality-check/SKILL.md`](skills/language-quality-check/SKILL.md)：使用语言检查器辅助校对，并审慎处理误报和隐私。
 
 ## 本地只读文档盘点工具
 
