@@ -30,6 +30,7 @@ python tools/dta_inventory.py ./data/raw --output ./data_inventory
 | [survey-research](skills/survey-research/SKILL.md) | 问卷研究的构念、抽样、题项、预测试、隐私和报告 |
 | [qualitative-research](skills/qualitative-research/SKILL.md) | 访谈、观察和文本研究的抽样、分析、反思性及证据呈现 |
 | [manuscript-generation](skills/manuscript-generation/SKILL.md) | 基于作者提供的真实材料构建论文草稿，并保留缺失信息占位符 |
+| [manuscript-code-audit](skills/manuscript-code-audit/SKILL.md) | 对照代码、配置、结果与来源核验论文主张，并明确审查范围和未解决项 |
 | [literature-review](skills/literature-review/SKILL.md) | 叙述性/整合性文献综述的检索规划、主题综合与研究空白分析 |
 | [systematic-review-prisma](skills/systematic-review-prisma/SKILL.md) | 系统综述协议、可复现检索、筛选记录和 PRISMA 报告 |
 | [citation-verification](skills/citation-verification/SKILL.md) | 核验参考文献元数据、出版状态及正文引文是否支持论断 |
